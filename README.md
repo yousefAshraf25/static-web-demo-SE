@@ -1,5 +1,4 @@
-# SCU University – Software Architecture Engineering 
-
+# SCU University – Software Architecture Engineering .
 ## Project Overview
 
 This project is a static website for SCU University, created as part of a Software Architecture Engineering Project.
